@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TÚ THANH DỊCH VỤ TIKTOK</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:linear-gradient(-45deg,#000000,#ff0050,#00f2ea,#111111);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+padding:20px;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-image:
+radial-gradient(circle,#ff0050 2px,transparent 2px),
+radial-gradient(circle,#00f2ea 2px,transparent 2px);
+background-size:80px 80px;
+animation:moveParticles 20s linear infinite;
+opacity:.2;
+z-index:0;
+}
+
+@keyframes moveParticles{
+from{
+transform:translateY(0);
+}
+to{
+transform:translateY(-80px);
+}
+}
+
+.card{
+position:relative;
+z-index:2;
+width:100%;
+max-width:430px;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.1);
+border-radius:25px;
+padding:30px;
+text-align:center;
+box-shadow:0 0 40px rgba(255,0,80,.4);
+}
+
+.logo{
+width:130px;
+height:130px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #ff0050;
+box-shadow:0 0 30px #ff0050;
+margin-bottom:15px;
+}
+
+h1{
+color:#fff;
+font-size:32px;
+margin-bottom:5px;
+}
+
+.tag{
+font-size:18px;
+font-weight:bold;
+color:#00f2ea;
+margin-bottom:15px;
+}
+
+.online{
+display:inline-block;
+padding:8px 16px;
+border-radius:20px;
+background:rgba(0,255,100,.15);
+color:#00ff88;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.desc{
+color:#ddd;
+line-height:1.7;
+margin-bottom:25px;
+}
+
+.btn{
+display:block;
+text-decoration:none;
+color:white;
+padding:16px;
+margin:12px 0;
+border-radius:15px;
+font-size:18px;
+font-weight:700;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.fb{
+background:#1877f2;
+}
+
+.tele{
+background:#229ED9;
+}
+
+.zalo{
+background:#0068ff;
+}
+
+.stats{
+display:flex;
+justify-content:space-between;
+margin:25px 0;
+}
+
+.box{
+width:31%;
+padding:10px;
+background:rgba(255,255,255,.08);
+border-radius:12px;
+color:white;
+}
+
+.box h3{
+font-size:22px;
+}
+
+.info{
+text-align:left;
+color:#ddd;
+line-height:2;
+margin-top:15px;
+}
+
+.footer{
+margin-top:20px;
+color:#aaa;
+font-size:13px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<div class="card">
+
+<img src="https://i.postimg.cc/hjnnTLQh/avt.jpg" class="logo">
+
+<h1>TÚ THANH</h1>
+
+<div class="tag">🚀 DỊCH VỤ TIKTOK</div>
+
+<div class="online">🟢 Đang hoạt động</div>
+
+<div class="desc">
+Chuyên hỗ trợ các vấn đề liên quan đến TikTok.<br>
+Tư vấn nhanh - hỗ trợ tận tình - chi phí hợp lý.
+</div>
+
+<a href="https://www.facebook.com/tu.thanh.507300" target="_blank" class="btn fb">
+📘 FACEBOOK
+</a>
+
+<a href="https://t.me/tothanhtu" target="_blank" class="btn tele">
+✈️ TELEGRAM
+</a>
+
+<a href="https://zalo.me/0377814354" target="_blank" class="btn zalo">
+💬 ZALO
+</a>
+
+<div class="stats">
+<div class="box">
+<h3>24/7</h3>
+<p>Hỗ trợ</p>
+</div>
+
+<div class="box">
+<h3>Nhanh</h3>
+<p>Phản hồi</p>
+</div>
+
+<div class="box">
+<h3>Uy tín</h3>
+<p>Dịch vụ</p>
+</div>
+</div>
+
+<div class="info">
+✅ Tư vấn miễn phí<br>
+✅ Hỗ trợ nhanh chóng<br>
+✅ Giá chỉ bằng một bữa ăn sáng<br>
+✅ Phản hồi trong ngày
+</div>
+
+<div class="footer">
+© 2026 Tú Thanh Dịch Vụ TikTok
+</div>
+
+</div>
+
+</body>
+</html>
